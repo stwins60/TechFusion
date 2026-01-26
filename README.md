@@ -1,3 +1,5 @@
+
+
 ## Building a Two-Tier Web Application with Flask, MySQL, and Redis
 
 ### Context:
@@ -50,3 +52,52 @@ The app is built with a two-tier architecture:
 
 #### MySQL:
 - **Persistent Storage**: Even though Redis speeds up data retrieval, MySQL remains the source of truth for user data. MySQL ensures that data is durable and accessible in the event of server crashes or restarts.
+
+
+#### Installation & Setup Guide
+
+### Prerequisites
+- Python 3.7+
+- MySQL server
+- Redis server
+
+### 1. Clone the Repository
+```bash
+git clone <repo-url>
+cd TechFusion
+```
+
+### 2. Create a Virtual Environment (Recommended)
+```bash
+python3 -m venv venv
+source venv/bin/activate
+```
+
+### 3. Install Dependencies
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Configure Environment Variables
+Create a `.env` file in the project root or set the following environment variables in your system:
+- `MYSQL_HOST` (default: localhost)
+- `MYSQL_USER` (default: root)
+- `MYSQL_PASSWORD` (default: empty)
+- `MYSQL_DB` (default: techfusion)
+- `REDIS_HOST` (default: localhost)
+- `REDIS_PORT` (default: 6379)
+- `SECRET_KEY` (default: your-secret-key)
+
+You can also edit these defaults in `config.py`.
+
+### 5. Initialize the Database
+- Import the schema from `database/schema.sql` into your MySQL server.
+
+### 6. Run the Application
+```bash
+python app.py
+```
+
+The app will be available at `http://localhost:5000` by default.
+
+---
