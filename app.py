@@ -7,7 +7,8 @@ import os
 load_dotenv()
 
 # load config.py into environment variables
-import config
+from config import Config
+config = Config()
 
 os.environ['MYSQL_HOST'] = config.MYSQL_HOST
 os.environ['MYSQL_USER'] = config.MYSQL_USER

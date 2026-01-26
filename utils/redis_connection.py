@@ -1,10 +1,10 @@
 import redis
-from config import REDIS_HOST, REDIS_PORT
+from config import Config
 
 def get_redis_client():
     return redis.StrictRedis(
-        host=REDIS_HOST,
-        port=REDIS_PORT,
+        host=Config.REDIS_HOST,
+        port=Config.REDIS_PORT,
         db=0,
         decode_responses=True
     )
